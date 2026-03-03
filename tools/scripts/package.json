@@ -1,0 +1,21 @@
+{
+  "name": "spooltool-can-sniffer",
+  "version": "1.0.0",
+  "description": "CAN traffic capture and analysis tools for SpoolTool boost controller",
+  "main": "capture.js",
+  "scripts": {
+    "capture": "node capture.js"
+  },
+  "keywords": [
+    "can",
+    "uds",
+    "obd2",
+    "ford",
+    "diagnostics"
+  ],
+  "author": "SpoolTool Project",
+  "license": "MIT",
+  "dependencies": {
+    "serialport": "^12.0.0"
+  }
+}
